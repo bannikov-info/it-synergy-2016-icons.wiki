@@ -19,4 +19,4 @@
 
 [Вот ссылка](https://raw.githubusercontent.com/bannikov-info/it-synergy-2016-icons/master/assets/google-material.gpl) на мой файл палитры цветов Material. Закиньте его в паку \Program Files\Inkscape\share\palettes\, перезапустите Inkscape, откройте диалог образцов цветов (Вид > Образцы цветов)  и в списке доступных палитр должна появиться палитра Google Material. Палитра цветов для Иллюстратора и Корела есть в [гайдлайне выше](https://www.google.com/design/spec/style/color.html#color-color-schemes).
 
-В итоге для группы “Способы коммуникации” у меня получилось [нечто такое](it-synergy-2016-icons/communication-icons/icons.svg). 
+В итоге для группы “Способы коммуникации” у меня получилось нечто такое <br/> ![](https://cdn.rawgit.com/bannikov-info/it-synergy-2016-icons/master/communication-icons/icons.svg). 
